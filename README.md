@@ -1,5 +1,7 @@
 # ChatGPT 续费前先看：Plus / Pro 自动续费、重复扣费怎么避免？
 
+> 新下单请使用新的第三方推广入口；已付款的旧订单、退款和售后仍按原订单通知处理，不要把旧订单号填到新站。
+
 很多国内用户第一次开通 ChatGPT Plus 或 Pro 时，只关注“怎么充值”。
 
 但到了第二个月，真正容易出问题的反而是续费。
@@ -17,7 +19,7 @@
 
 国内 ChatGPT Plus、Pro、Codex 自助开通与续费可以参考：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 ---
 
@@ -84,7 +86,7 @@ Plus / Pro / Free
 
 入口：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 进入爱续费以后，根据自己的实际需求选择：
 
@@ -119,7 +121,7 @@ Plus / Pro / Free
 
 爱续费入口：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 付款以后建议保留：
 
@@ -159,7 +161,7 @@ Plus / Pro / Free
 
 查看当前可办理的方案：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 ---
 
@@ -201,7 +203,7 @@ Plus / Pro / Free
 
 Codex 相关方案可以查看：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 ---
 
@@ -315,6 +317,6 @@ ChatGPT 续费最容易踩的坑，不是不会付款，而是：
 
 国内 ChatGPT Plus、Pro、Codex 自助开通与续费入口：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 > 爱续费为第三方服务平台，并非 OpenAI 官方网站。具体套餐、价格、续费规则、处理时间和售后说明，请以网站实时页面为准。
